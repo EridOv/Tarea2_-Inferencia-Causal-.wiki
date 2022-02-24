@@ -1,7 +1,3 @@
-### De las “cajas negras” y otras historias
-
-***
-
 _Ericka Deyanira Ovando B._
 
 ***
